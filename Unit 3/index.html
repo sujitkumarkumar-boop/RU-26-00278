@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Editable Student Information Card</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <section class="card-wrap">
+      <p class="hint">Click any highlighted text on the card to edit it.</p>
+
+      <article class="student-card">
+        <!-- WhatsApp-style default avatar (no photo) -->
+        <div class="avatar" aria-label="Default profile picture">
+          <svg class="avatar-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="8" r="4" />
+            <path d="M4 20c0-3.8 3.6-6 8-6s8 2.2 8 6" />
+          </svg>
+        </div>
+
+        <div class="details">
+          <span class="tag" contenteditable="true" spellcheck="false">CSE Undergraduate</span>
+          <h1 class="name" contenteditable="true" spellcheck="false">Aarav Sharma</h1>
+
+          <div class="rows">
+            <div class="row">
+              <span class="label">Course</span>
+              <span class="value" contenteditable="true" spellcheck="false">B.Tech CSE</span>
+            </div>
+            <div class="row">
+              <span class="label">Roll No</span>
+              <span class="value" contenteditable="true" spellcheck="false">RU24CSE001</span>
+            </div>
+            <div class="row">
+              <span class="label">Semester</span>
+              <span class="value" contenteditable="true" spellcheck="false">3rd Sem</span>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+</body>
+</html>

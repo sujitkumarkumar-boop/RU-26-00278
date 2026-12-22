@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechFest 2026 - Event Registration</title>
+</head>
+<body>
+  <header>
+    <h1>TechFest 2026 — Online Event Registration</h1>
+    <p>
+      Join our annual inter-college hackathon, coding sprint, and UI/UX design showcase
+      hosted by the School of Computer Science and Engineering.
+    </p>
+  </header>
+
+  <main>
+    <form action="#" method="post">
+      <div>
+        <label for="fullName">Participant Name:</label><br>
+        <input type="text" id="fullName" name="fullName" required placeholder="Enter your full name">
+      </div>
+      <br>
+
+      <div>
+        <label for="email">Email Address:</label><br>
+        <input type="email" id="email" name="email" required placeholder="name@example.com">
+      </div>
+      <br>
+
+      <div>
+        <label for="phone">Phone Number:</label><br>
+        <input
+          type="tel"
+          id="phone"
+          name="phone"
+          pattern="[0-9]{10}"
+          required
+          placeholder="10-digit mobile number"
+        >
+      </div>
+      <br>
+
+      <div>
+        <label for="dob">Date of Birth:</label><br>
+        <input type="date" id="dob" name="dob" required>
+      </div>
+      <br>
+
+      <fieldset>
+        <legend>Event Category</legend>
+        <label>
+          <input type="radio" name="category" value="hackathon" required>
+          Hackathon
+        </label>
+        <label>
+          <input type="radio" name="category" value="coding-contest">
+          Coding Contest
+        </label>
+        <label>
+          <input type="radio" name="category" value="ui-ux-sprint">
+          UI/UX Sprint
+        </label>
+      </fieldset>
+      <br>
+
+      <div>
+        <label>
+          <input type="checkbox" name="terms" required>
+          I accept the event terms and conditions.
+        </label>
+      </div>
+      <br>
+
+      <button type="submit">Submit</button>
+      <button type="reset">Reset</button>
+    </form>
+  </main>
+</body>
+</html>

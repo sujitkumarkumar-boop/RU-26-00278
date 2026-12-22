@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="calc-card">
+    <h1>Calculator</h1>
+
+    <div class="inputs">
+      <label>
+        <span>First Number</span>
+        <input type="number" id="num1" step="any" placeholder="0">
+      </label>
+      <label>
+        <span>Second Number</span>
+        <input type="number" id="num2" step="any" placeholder="0">
+      </label>
+    </div>
+
+    <div class="actions">
+      <button type="button" id="addBtn" class="btn add">+</button>
+      <button type="button" id="subBtn" class="btn sub">−</button>
+      <button type="button" id="mulBtn" class="btn mul">×</button>
+      <button type="button" id="divBtn" class="btn div">÷</button>
+    </div>
+
+    <div class="result-box" aria-live="polite">
+      <span class="result-label">Result</span>
+      <p id="result" class="result-value">—</p>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
